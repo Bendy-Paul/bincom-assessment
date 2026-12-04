@@ -28,6 +28,11 @@ Thumbs.db
 bootstrap/cache/*.php
 !bootstrap/cache/.gitignore
 
+# Never expose the front controller / Apache config as static files.
+# api/index.php bootstraps Laravel on its own.
+public/index.php
+public/.htaccess
+
 # Tests & dev-only files
 phpunit.xml
 tests/
