@@ -1,0 +1,47 @@
+{
+  "buildCommand": "composer install --no-dev --optimize-autoloader && npm install --ignore-scripts && npm run build",
+  "devCommand": "php artisan serve",
+  "installCommand": "composer install --no-dev --optimize-autoloader && npm install --ignore-scripts",
+  "framework": "laravel",
+  "regions": ["iad1"],
+  "functions": {
+    "public/index.php": {
+      "runtime": "php-8.3",
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/public/index.php"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/build/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(css|js|png|jpg|jpeg|gif|ico|svg|woff|woff2|ttf|eot)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "env": {
+    "APP_ENV": "production",
+    "APP_DEBUG": "false",
+    "LOG_CHANNEL": "stderr",
+    "SESSION_DRIVER": "cookie",
+    "CACHE_STORE": "array",
+    "QUEUE_CONNECTION": "sync"
+  }
+}

@@ -1,0 +1,50 @@
+# Vercel ignore file
+# Exclude files not needed for deployment
+
+# Dependencies
+node_modules
+vendor
+
+# Local environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+storage/logs/*.log
+*.log
+
+# Cache
+bootstrap/cache/*.php
+!bootstrap/cache/.gitignore
+
+# Testing
+phpunit.xml
+tests/
+
+# Development
+*.md
+!README.md
+CLAUDE.md
+CLAUDE_tmp.html
+
+# Database
+database/*.sqlite
+database/*.sql
+
+# Git
+.git
+.gitignore
+
+# Vercel
+.vercel
