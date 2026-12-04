@@ -1,8 +1,0 @@
-fix(vercel): use vercel-php runtime, public output dir, and hosted MySQL
-
-- Replace legacy builds config with functions + vercel-php@0.7.4
-- Serve Vite assets from public via outputDirectory (filesystem first)
-- Make api/index.php self-contained and hide public/index.php from static output
-- Commit built Vite assets so styling survives without a Vercel build
-- Point production env at the free freesqldatabase MySQL instance
-- Redirect Laravel caches/views to /tmp for the read-only filesystem
