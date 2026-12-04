@@ -3,12 +3,6 @@
   "devCommand": "php artisan serve",
   "installCommand": "composer install --no-dev --optimize-autoloader && npm install --ignore-scripts",
   "regions": ["iad1"],
-  "functions": {
-    "api/index.php": {
-      "runtime": "php@8.3",
-      "maxDuration": 30
-    }
-  },
   "rewrites": [
     {
       "source": "/(.*)",
