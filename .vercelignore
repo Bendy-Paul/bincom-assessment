@@ -1,50 +1,48 @@
-# Vercel ignore file
-# Exclude files not needed for deployment
+# Vercel ignore list — keep the deployment small and let the PHP runtime
+# rebuild Composer dependencies itself.
 
-# Dependencies
+# Dependencies (installed by Vercel / vercel-php at build time)
 node_modules
 vendor
 
-# Local environment
+# Environment files (set these in the Vercel dashboard instead)
 .env
 .env.local
 .env.*.local
+.env.production
 
-# IDE
+# IDE / editor
 .vscode
 .idea
 *.swp
 *.swo
 
-# OS
+# OS noise
 .DS_Store
 Thumbs.db
 
 # Logs
-storage/logs/*.log
 *.log
 
-# Cache
+# Laravel build caches (regenerated into /tmp at runtime)
 bootstrap/cache/*.php
 !bootstrap/cache/.gitignore
 
-# Testing
+# Tests & dev-only files
 phpunit.xml
 tests/
 
-# Development
-*.md
-!README.md
-CLAUDE.md
-CLAUDE_tmp.html
-
-# Database
+# Local databases and raw dumps (production data lives in an external DB)
 database/*.sqlite
 database/*.sql
 
-# Git
+# Docs / agent files
+*.md
+CLAUDE_tmp.html
+.agents
+.claude
+
+# VCS / Vercel internals
 .git
 .gitignore
-
-# Vercel
 .vercel
