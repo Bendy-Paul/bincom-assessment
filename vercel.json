@@ -4,7 +4,7 @@
   "installCommand": "composer install --no-dev --optimize-autoloader && npm install --ignore-scripts",
   "regions": ["iad1"],
   "functions": {
-    "public/index.php": {
+    "api/index.php": {
       "runtime": "now-php@1.0.0",
       "maxDuration": 30
     }
@@ -12,7 +12,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "/public/index.php"
+      "destination": "/api/index.php"
     }
   ],
   "headers": [
