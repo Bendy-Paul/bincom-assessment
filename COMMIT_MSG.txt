@@ -1,8 +1,0 @@
-fix(vercel): use vercel-php runtime and correct Laravel serverless setup
-
-- Replace invalid runtime identifiers with vercel-php@0.7.4 (PHP 8.3)
-- Use legacy builds+routes config so Vercel does not misdetect Vite
-- api/index.php now simply forwards to public/index.php
-- Redirect all writable Laravel paths (views/cache) to /tmp
-- Use cookie sessions and array cache for read-only serverless FS
-- Simplify .vercelignore and drop duplicate GitHub Actions deploy workflow
