@@ -2,7 +2,6 @@
   "buildCommand": "composer install --no-dev --optimize-autoloader && npm install --ignore-scripts && npm run build",
   "devCommand": "php artisan serve",
   "installCommand": "composer install --no-dev --optimize-autoloader && npm install --ignore-scripts",
-  "framework": "laravel",
   "regions": ["iad1"],
   "functions": {
     "public/index.php": {
