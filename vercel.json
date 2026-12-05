@@ -17,7 +17,6 @@
     "APP_NAME": "Bincom Election Results",
     "APP_ENV": "production",
     "APP_DEBUG": "false",
-    "APP_KEY": "base64:skHozg/nbUDoF3eeJC3h2AvurJuuDpvgCXZX/GCfSHM=",
     "APP_CONFIG_CACHE": "/tmp/config.php",
     "APP_EVENTS_CACHE": "/tmp/events.php",
     "APP_PACKAGES_CACHE": "/tmp/packages.php",
@@ -27,11 +26,6 @@
     "SESSION_DRIVER": "cookie",
     "LOG_CHANNEL": "stderr",
     "VIEW_COMPILED_PATH": "/tmp/views",
-    "DB_CONNECTION": "mysql",
-    "DB_HOST": "sql7.freesqldatabase.com",
-    "DB_PORT": "3306",
-    "DB_DATABASE": "sql7842057",
-    "DB_USERNAME": "sql7842057",
-    "DB_PASSWORD": "F6N6iFIpky"
+    "DB_CONNECTION": "mysql"
   }
 }
